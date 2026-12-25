@@ -1,8 +1,8 @@
 # ClaimHarvest Pitch
 
-![make.fun](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9?repo=alvaradoze%2Fpitch-investor-makefun)
-![make.fun rank](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9?repo=alvaradoze%2Fpitch-investor-makefun&type=rank)
-![make.fun reward](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9?repo=alvaradoze%2Fpitch-investor-makefun&type=reward)
+![make.fun](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9.svg)
+![make.fun rank](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9/alvaradoze/pitch-investor-makefun/rank.svg)
+![make.fun reward](https://make.fun/badge/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9/alvaradoze/pitch-investor-makefun/reward.svg)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9).
 
